@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://essensglobalbestpowerteam-dot.github.io/essens-global-partner/sitemap.xml
